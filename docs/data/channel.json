@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2025-09-14T00:52:23.592029Z",
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "CZRwY5DH8a6hoEW1dDR7utUwkkU",
+      "id": "UCEG9NbLoXvn5ccG2vGvBAow",
+      "snippet": {
+        "title": "EMPEROR PRINCE",
+        "description": "ALL ABOUT EDUCATION ",
+        "customUrl": "@emperorprince00",
+        "publishedAt": "2025-02-10T01:28:51.959163Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/B5dkBttrmkPmK8_r6sNvZ-qO9zBVQ5JYN-baj-T5nyxmJi6qtXAvL1do-q5Rnn0b1zkcgW2XXw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/B5dkBttrmkPmK8_r6sNvZ-qO9zBVQ5JYN-baj-T5nyxmJi6qtXAvL1do-q5Rnn0b1zkcgW2XXw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/B5dkBttrmkPmK8_r6sNvZ-qO9zBVQ5JYN-baj-T5nyxmJi6qtXAvL1do-q5Rnn0b1zkcgW2XXw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "EMPEROR PRINCE",
+          "description": "ALL ABOUT EDUCATION "
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "LL",
+          "uploads": "UUEG9NbLoXvn5ccG2vGvBAow"
+        }
+      },
+      "statistics": {
+        "viewCount": "11213",
+        "subscriberCount": "3",
+        "hiddenSubscriberCount": false,
+        "videoCount": "19"
+      }
+    }
+  ]
+}

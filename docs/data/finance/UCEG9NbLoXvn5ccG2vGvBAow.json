@@ -1,0 +1,169 @@
+{
+  "channelId": "UCEG9NbLoXvn5ccG2vGvBAow",
+  "last7Days": {
+    "days": 5,
+    "totals": {
+      "views": 1071.0,
+      "watchTimeMinutes": 208.0
+    },
+    "avgPerDay": {
+      "views": 214.2,
+      "watchTimeMinutes": 41.6
+    }
+  },
+  "last28Days": {
+    "days": 23,
+    "totals": {
+      "views": 5863.0,
+      "watchTimeMinutes": 1432.0
+    },
+    "avgPerDay": {
+      "views": 254.91304347826087,
+      "watchTimeMinutes": 62.26086956521739
+    }
+  },
+  "series7": [
+    {
+      "day": "2025-09-07",
+      "views": 689,
+      "watchTimeMinutes": 133
+    },
+    {
+      "day": "2025-09-08",
+      "views": 241,
+      "watchTimeMinutes": 68
+    },
+    {
+      "day": "2025-09-09",
+      "views": 26,
+      "watchTimeMinutes": 0
+    },
+    {
+      "day": "2025-09-10",
+      "views": 57,
+      "watchTimeMinutes": 2
+    },
+    {
+      "day": "2025-09-11",
+      "views": 58,
+      "watchTimeMinutes": 5
+    }
+  ],
+  "series28": [
+    {
+      "day": "2025-08-17",
+      "views": 1,
+      "watchTimeMinutes": 0
+    },
+    {
+      "day": "2025-08-18",
+      "views": 575,
+      "watchTimeMinutes": 272
+    },
+    {
+      "day": "2025-08-19",
+      "views": 218,
+      "watchTimeMinutes": 116
+    },
+    {
+      "day": "2025-08-20",
+      "views": 1,
+      "watchTimeMinutes": 2
+    },
+    {
+      "day": "2025-08-21",
+      "views": 1,
+      "watchTimeMinutes": 0
+    },
+    {
+      "day": "2025-08-25",
+      "views": 772,
+      "watchTimeMinutes": 155
+    },
+    {
+      "day": "2025-08-26",
+      "views": 350,
+      "watchTimeMinutes": 69
+    },
+    {
+      "day": "2025-08-27",
+      "views": 1227,
+      "watchTimeMinutes": 293
+    },
+    {
+      "day": "2025-08-28",
+      "views": 152,
+      "watchTimeMinutes": 10
+    },
+    {
+      "day": "2025-08-29",
+      "views": 486,
+      "watchTimeMinutes": 131
+    },
+    {
+      "day": "2025-08-30",
+      "views": 340,
+      "watchTimeMinutes": 99
+    },
+    {
+      "day": "2025-08-31",
+      "views": 20,
+      "watchTimeMinutes": 3
+    },
+    {
+      "day": "2025-09-01",
+      "views": 14,
+      "watchTimeMinutes": 0
+    },
+    {
+      "day": "2025-09-02",
+      "views": 90,
+      "watchTimeMinutes": 9
+    },
+    {
+      "day": "2025-09-03",
+      "views": 8,
+      "watchTimeMinutes": 2
+    },
+    {
+      "day": "2025-09-04",
+      "views": 173,
+      "watchTimeMinutes": 12
+    },
+    {
+      "day": "2025-09-05",
+      "views": 12,
+      "watchTimeMinutes": 0
+    },
+    {
+      "day": "2025-09-06",
+      "views": 352,
+      "watchTimeMinutes": 51
+    },
+    {
+      "day": "2025-09-07",
+      "views": 689,
+      "watchTimeMinutes": 133
+    },
+    {
+      "day": "2025-09-08",
+      "views": 241,
+      "watchTimeMinutes": 68
+    },
+    {
+      "day": "2025-09-09",
+      "views": 26,
+      "watchTimeMinutes": 0
+    },
+    {
+      "day": "2025-09-10",
+      "views": 57,
+      "watchTimeMinutes": 2
+    },
+    {
+      "day": "2025-09-11",
+      "views": 58,
+      "watchTimeMinutes": 5
+    }
+  ]
+}
